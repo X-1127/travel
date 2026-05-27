@@ -1,0 +1,63 @@
+# 环境变量（包含 API Key，绝对不能提交）
+.env
+
+# Python 虚拟环境
+venv/
+env/
+.venv/
+ENV/
+
+# Python 编译缓存
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+.Python
+
+# 包管理相关
+pip-log.txt
+pip-delete-this-directory.txt
+pip-selfcheck.json
+.eggs/
+*.egg-info/
+*.egg
+dist/
+build/
+
+# IDE 配置（根据你使用的编辑器选择）
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook 临时文件
+.ipynb_checkpoints/
+
+# 日志文件
+*.log
+
+# 数据库文件（如果有）
+*.db
+*.sqlite
+*.sqlite3
+
+# Chainlit 运行时文件（可能有缓存）
+chainlit_output/
+.chainlit/
+
+# 测试覆盖率
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# mypy 类型检查
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# 项目生成的文件（如果有）
+output/
+temp/

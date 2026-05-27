@@ -1,0 +1,7 @@
+langchain>=1.0.0                # 主框架（最新稳定版）
+langchain-deepseek>=0.3.0       # DeepSeek官方集成包（新版首选）
+langchain-community>=0.3.0      # 社区工具（按需）
+python-dotenv>=1.0.0            # 管理环境变量
+pydantic>=2.10.0                # 数据验证（LangChain 1.0+ 基于Pydantic v2）
+langgraph>=0.5.0                # 代理运行时（create_react_agent依赖）
+chainlit>=1.0.0
