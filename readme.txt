@@ -23,8 +23,8 @@ AI 旅行助手
 ### 1. 克隆仓库
 
 ```bash
-git clone https://github.com/X-1127/travel-assistant.git
-cd travel-assistant
+git clone https://github.com/X-1127/travel.git
+cd travel
 2. 创建虚拟环境（推荐）
 bash
 python -m venv venv
